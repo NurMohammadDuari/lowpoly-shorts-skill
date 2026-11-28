@@ -1,0 +1,53 @@
+name: Feature request
+description: Suggest a new rule, camera preset, reference or workflow improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas that come from a real short are the most useful. Tell us what
+        broke and what would have fixed it.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      placeholder: When the hero falls, the camera clips through the floor because...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
+      description: Describe the rule, preset, file or workflow you want.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Script / formula
+        - Shots / camera
+        - PS1 shader / look
+        - Hero / animation
+        - Sound / voice
+        - Reviewer loop
+        - Install / docs
+        - Accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A frame, a clip, a link or the short where this happened.
+    validations:
+      required: false

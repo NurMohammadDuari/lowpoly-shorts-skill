@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output
+dist/
+build/
+renders/
+out/
+*.mp4
+*.mov
+*.webm
+
+# Local engine / generated projects
+lowpoly-engine/
+videos/
+assets/models/*.glb
+assets/models/*.gltf
+assets/tex/
+*.mp3
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

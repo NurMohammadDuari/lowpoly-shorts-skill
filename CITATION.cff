@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this skill, please cite it as below."
+title: "Low-Poly Shorts Skill"
+abstract: "A Claude Code skill for building PS1-style low-poly vertical shorts with Three.js and HyperFrames."
+authors:
+  - family-names: "Duari"
+    given-names: "Nur Mohammad"
+    alias: "NurMohammadDuari"
+    website: "https://github.com/NurMohammadDuari"
+repository-code: "https://github.com/NurMohammadDuari/lowpoly-shorts-skill"
+url: "https://github.com/NurMohammadDuari/lowpoly-shorts-skill"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+version: "1.0.0"
+date-released: "2026-11-28"
+keywords:
+  - claude-code
+  - claude-skill
+  - low-poly
+  - ps1
+  - threejs
+  - hyperframes
+  - youtube-shorts

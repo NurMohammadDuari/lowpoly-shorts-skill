@@ -1,0 +1,44 @@
+name: Accessibility barrier
+description: Report something that blocks people with disabilities
+title: "[Accessibility]: "
+labels: ["accessibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Accessibility reports are treated as bugs. Thank you for helping make
+        this project usable for more people.
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What is the barrier?
+      description: What were you trying to do, and where did it fail?
+    validations:
+      required: true
+  - type: input
+    id: at
+    attributes:
+      label: Assistive technology and version
+      placeholder: NVDA 2026.1 on Windows 11, VoiceOver on macOS 15, ...
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: File, page or step
+      placeholder: README install section, step 2
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would work better?
+    validations:
+      required: false
+  - type: checkboxes
+    id: contact
+    attributes:
+      label: Contact preference
+      options:
+        - label: You may contact me in this issue for follow-up questions.
+          required: false

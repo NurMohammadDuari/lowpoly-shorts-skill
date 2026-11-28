@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security report
+    url: https://github.com/NurMohammadDuari/lowpoly-shorts-skill/security/advisories/new
+    about: Report a vulnerability privately. Do not open a public issue.
+  - name: Read the skill first
+    url: https://github.com/NurMohammadDuari/lowpoly-shorts-skill/blob/main/lowpoly-shorts/SKILL.md
+    about: The full workflow, from engine build to final render.
+  - name: Common mistakes
+    url: https://github.com/NurMohammadDuari/lowpoly-shorts-skill/blob/main/lowpoly-shorts/references/rules.md
+    about: 30 mistakes from ~200 shorts. Check here before reporting a bug.

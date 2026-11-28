@@ -1,0 +1,61 @@
+name: Bug report
+description: Report something that is wrong, broken or misleading
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Please do not include
+        secrets, tokens or personal data.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the problem.
+      placeholder: The install step fails because...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: I expected the skill folder to be copied to ~/.claude/skills/
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Clone the repo
+        2. Run ...
+        3. See error
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File or section
+      description: Which file or heading is affected?
+      placeholder: lowpoly-shorts/references/shots.md
+    validations:
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Linux
+        - Windows
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, logs or context
+      description: Drag images here if useful. Remove anything private first.
+    validations:
+      required: false
