@@ -10,6 +10,8 @@ Make PS1-style low-poly shorts (YouTube Shorts, TikTok, Reels) with Claude Code 
 The skill builds a small reusable Three.js engine once, then turns every new short into plain data: a script, a voiceover, word timestamps and a shot list.
 
 > Created and maintained by **Nur Mohammad Duari**.
+>
+> With a cameo credit to **Joris der G**, whose original low-poly workflow inspired this skill — [thank you](ACKNOWLEDGEMENTS.md).
 
 ---
 
@@ -32,6 +34,7 @@ lowpoly-shorts-skill/
 ├── CONTRIBUTING.md            # how to help
 ├── SECURITY.md                # how to report a vulnerability
 ├── ACCESSIBILITY.md           # accessibility commitment and limits
+├── ACKNOWLEDGEMENTS.md        # cameo credit to Joris der G
 ├── .github/
 │   ├── ISSUE_TEMPLATE/        # bug, feature and accessibility forms
 │   └── pull_request_template.md
@@ -108,6 +111,7 @@ If you modify the skill, say so and link the original.
 ## Credits
 
 - Author and maintainer: **Nur Mohammad Duari** ([@NurMohammadDuari](https://github.com/NurMohammadDuari)).
+- Original inspiration and cameo credit: **Joris der G** — thank you for the low-poly workflow this skill is built on. See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
 - Recommended character assets: [Quaternius](https://quaternius.com) (CC0), [Kenney](https://kenney.nl) (CC0), [Poly Pizza](https://poly.pizza) (CC0).
 - Only use models and textures whose licence allows commercial use. Mark AI voice where the platform requires it.
 

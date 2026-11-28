@@ -87,6 +87,7 @@ Keep `RULES.md` from minute one. Every time the user or the reviewer finds a mis
 ## Licenses
 
 - **This skill:** © 2026 Nur Mohammad Duari, CC BY 4.0. Credit and link back when you use it.
+- **Cameo credit:** thanks to **Joris der G**, whose original low-poly workflow inspired this skill.
 - Use CC0 models (Quaternius, Kenney, Poly Pizza CC0) or assets whose license allows commercial use. Real celebrities only as obvious low-poly parodies. Mark AI voice if the platform asks.
 
 ## References
